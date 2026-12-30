@@ -1,0 +1,34 @@
+{
+  "q01": {
+    "file": "q01.txt",
+    "docType": "quote",
+    "fields": [
+      {"name": "vendor", "kind": "text", "description": "견적을 낸 공급자 회사 이름"},
+      {"name": "customer", "kind": "text", "description": "견적을 받는 회사 이름"},
+      {"name": "total", "kind": "integer", "description": "합계 금액(부가세 포함, 원)"},
+      {"name": "valid_until", "kind": "date", "description": "견적 유효기한"}
+    ],
+    "answers": {
+      "vendor": "(주)푸른목재",
+      "customer": "하늘가구 주식회사",
+      "total": 2640000,
+      "valid_until": "2027-01-25"
+    }
+  },
+  "q02": {
+    "file": "q02.txt",
+    "docType": "quote",
+    "fields": [
+      {"name": "vendor", "kind": "text", "description": "견적을 낸 공급자 회사 이름"},
+      {"name": "customer", "kind": "text", "description": "견적을 받는 회사 이름"},
+      {"name": "total", "kind": "integer", "description": "합계 금액(부가세 포함, 원)"},
+      {"name": "valid_until", "kind": "date", "description": "견적 유효기한"}
+    ],
+    "answers": {
+      "vendor": "주식회사 별빛전산",
+      "customer": "늘봄학원",
+      "total": 5940000,
+      "valid_until": null
+    }
+  }
+}
